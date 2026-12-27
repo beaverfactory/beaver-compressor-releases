@@ -45,6 +45,16 @@
 
 ALZ, EGG, XAR, PKG는 지원하지 않습니다. 분할 RAR은 아직 검증되지 않았습니다.
 
+
+## 문의 및 오류 제보
+
+비버집을 사용하면서 불편한 점이나 개선 아이디어가 있다면 알려 주세요.
+
+- 오류 제보 및 기능 제안: [GitHub Issues](https://github.com/beaverfactory/beaver-compressor-releases/issues)
+- 이용 문의: [support@beaverfactory.kr](mailto:support@beaverfactory.kr)
+
+공개 이슈에는 비밀번호, 개인 파일 또는 민감한 정보를 포함하지 말아 주세요.
+
 ---
 
 비버집은 비버팩토리가 만드는 무료 Mac 압축 프로그램입니다.
