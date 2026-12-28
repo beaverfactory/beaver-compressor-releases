@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/beaverzip-app-icon.png" width="128" alt="비버집 앱 아이콘" />
-</p>
-
 <h1 align="center">비버집 (BeaverZip)</h1>
 
 <p align="center">광고 없이, 부담 없이. Mac에서 파일을 압축하는 가장 편한 방법을 찾습니다.</p>
@@ -9,6 +5,10 @@
 <p align="center">
   <a href="https://github.com/beaverfactory/beaver-compressor-releases/releases/latest"><strong>최신 버전 다운로드</strong></a>
 </p>
+
+[![비버집 시연 영상 보기](./assets/BeaverZip-YouTube-thumbnail.jpg)](https://youtu.be/OfSCTC2vlK0)
+
+[한국어 시연 영상 보기 · YouTube](https://youtu.be/OfSCTC2vlK0)
 
 ## 작은 불편에서 시작했습니다
 
