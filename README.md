@@ -28,13 +28,20 @@
 
 ## 다운로드 및 설치
 
-현재 버전은 **0.2.0**입니다. Apple Silicon Mac(M1 이상), macOS 15 이상을 대상으로 합니다.
+현재 버전은 **0.2.0**입니다. macOS 15 이상에서 사용하실 수 있습니다. Apple 메뉴의 **이 Mac에 관하여**에서 칩 또는 프로세서를 확인해 파일을 고르세요.
 
-1. [최신 릴리스](https://github.com/beaverfactory/beaver-compressor-releases/releases/latest)에서 DMG 설치 파일을 내려받습니다.
-2. 함께 제공되는 SHA-256 파일로 다운로드 무결성을 확인합니다.
+| Mac 종류 | 설치 파일과 해시 |
+| --- | --- |
+| Apple Silicon (M1 이상) | [arm64 DMG](https://github.com/beaverfactory/beaver-compressor-releases/releases/download/v0.2.0/BeaverZip-0.2.0-arm64.dmg) · [SHA-256](https://github.com/beaverfactory/beaver-compressor-releases/releases/download/v0.2.0/BeaverZip-0.2.0-arm64.dmg.sha256) |
+| Intel | [x86_64 DMG](https://github.com/beaverfactory/beaver-compressor-releases/releases/download/v0.2.0/BeaverZip-0.2.0-x86_64.dmg) · [SHA-256](https://github.com/beaverfactory/beaver-compressor-releases/releases/download/v0.2.0/BeaverZip-0.2.0-x86_64.dmg.sha256) |
+
+Intel용은 M1 Mac의 Rosetta에서 합성 테스트를 통과했습니다. 실제 Intel Mac의 설치·실행과 Finder 연동, 알림 배너는 아직 확인하지 못했습니다.
+
+1. 위 표에서 해당 Mac용 DMG와 SHA-256 파일을 같은 폴더에 내려받습니다.
+2. 해당 폴더에서 터미널을 열고 Apple Silicon은 `shasum -a 256 -c BeaverZip-0.2.0-arm64.dmg.sha256`, Intel은 `shasum -a 256 -c BeaverZip-0.2.0-x86_64.dmg.sha256`을 실행합니다. 결과가 `OK`일 때만 진행하세요.
 3. DMG를 열고 비버집을 응용 프로그램 폴더로 옮깁니다.
 
-> 이 버전은 ad-hoc 서명으로 Apple 공증을 받지 않았습니다. 첫 실행이 차단될 수 있으므로 릴리스의 설치 안내와 파일 해시를 확인해 주세요.
+> 두 앱 모두 ad-hoc 서명이며 Apple 공증을 받지 않았습니다. 검수 환경에서 Gatekeeper의 실행 평가가 거부됐습니다. [릴리스의 설치 안내](https://github.com/beaverfactory/beaver-compressor-releases/releases/tag/v0.2.0)와 [Apple의 보안 안내](https://support.apple.com/ko-kr/102445)를 확인하세요.
 
 ## 지원 형식
 
